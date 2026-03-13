@@ -1,0 +1,41 @@
+workflows:
+  android-release:
+    name: Tasker Nigeria - Android Release
+    max_build_duration: 60
+    environment:
+      flutter: stable
+      android_signing:
+        - tasker_keystore       # set up in Codemagic dashboard under Code Signing
+    scripts:
+      - name: Get Flutter packages
+        script: flutter pub get
+
+      - name: Build release APK
+        script: flutter build apk --release
+
+    artifacts:
+      - build/app/outputs/flutter-apk/app-release.apk
+      - build/app/outputs/bundle/release/app-release.aab
+
+    publishing:
+      email:
+        recipients:
+          - admin@tasker.ng
+        notify:
+          success: true
+          failure: true
+
+  android-debug:
+    name: Tasker Nigeria - Android Debug
+    max_build_duration: 30
+    environment:
+      flutter: stable
+    scripts:
+      - name: Get Flutter packages
+        script: flutter pub get
+
+      - name: Build debug APK
+        script: flutter build apk --debug
+
+    artifacts:
+      - build/app/outputs/flutter-apk/app-debug.apk

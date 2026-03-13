@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter clean:*)",
+      "Bash(flutter pub get:*)",
+      "Bash(taskkill:*)",
+      "Bash(tasklist:*)",
+      "Bash(findstr:*)",
+      "Bash(tee:*)",
+      "Bash(find:*)",
+      "Bash(cmd //c \"flutter doctor -v\")",
+      "Bash(flutter build:*)",
+      "Bash(powershell -Command \"Get-Process | Where-Object {$_ProcessName -match ''dart|flutter|gradle|java''} | Select-Object ProcessName, Id, CPU, WorkingSet | Format-Table\")",
+      "Bash(pkill:*)",
+      "Bash(cmd //c \"cd /d C:\\\\Users\\\\donvc\\\\OneDrive\\\\Documents\\\\AiCP\\\\workspace_app\\\\tasker\\\\mobile_flutter && flutter pub get\")",
+      "Bash(cmd //c \"cd /d C:\\\\Users\\\\donvc\\\\OneDrive\\\\Documents\\\\AiCP\\\\workspace_app\\\\tasker\\\\mobile_flutter && flutter build apk --debug\")",
+      "Bash(where /R 'C:\\\\Program Files' AndroidStudio.exe)",
+      "Bash(ls:*)",
+      "Bash(cmd //c \"echo %ANDROID_HOME%\")",
+      "Bash(cmd //c \"echo %ANDROID_SDK_ROOT%\")",
+      "Bash(cmd //c \"flutter config --android-sdk C:\\\\Users\\\\donvc\\\\AppData\\\\Local\\\\Android\\\\Sdk\")",
+      "Bash(curl -L --connect-timeout 15 -o \"/c/Users/donvc/.gradle/wrapper/dists/gradle-8.14-all/c2qonpi39x1mddn7hk5gh9iqj/gradle-8.14-all.zip\" \"https://services.gradle.org/distributions/gradle-8.14-all.zip\" 2>&1 | head -20)",
+      "Bash(where gradle:*)",
+      "Read(//c/Program Files/**)",
+      "Bash(cmd //c \"powershell -Command \\\\\"Invoke-WebRequest -Uri 'https://services.gradle.org/distributions/gradle-8.14-all.zip' -OutFile 'C:\\\\\\\\Users\\\\\\\\donvc\\\\\\\\.gradle\\\\\\\\wrapper\\\\\\\\dists\\\\\\\\gradle-8.14-all\\\\\\\\c2qonpi39x1mddn7hk5gh9iqj\\\\\\\\gradle-8.14-all.zip' -TimeoutSec 30 2>&1; Write-Host 'Done'\\\\\"\")",
+      "Bash(cmd //c \"ping -n 2 services.gradle.org\")",
+      "Bash(cmd //c \"bitsadmin /transfer gradleDownload /download /priority HIGH \\\\\"https://services.gradle.org/distributions/gradle-8.14-all.zip\\\\\" \\\\\"C:\\\\\\\\Users\\\\\\\\donvc\\\\\\\\.gradle\\\\\\\\wrapper\\\\\\\\dists\\\\\\\\gradle-8.14-all\\\\\\\\c2qonpi39x1mddn7hk5gh9iqj\\\\\\\\gradle-8.14-all.zip\\\\\"\")",
+      "Bash(cmd //c \"powershell -NoProfile -Command \\\\\"[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; \\(New-Object System.Net.WebClient\\).DownloadFile\\('https://services.gradle.org/distributions/gradle-8.14-all.zip', 'C:\\\\\\\\Users\\\\\\\\donvc\\\\\\\\.gradle\\\\\\\\wrapper\\\\\\\\dists\\\\\\\\gradle-8.14-all\\\\\\\\c2qonpi39x1mddn7hk5gh9iqj\\\\\\\\gradle-8.14-all.zip'\\); Write-Host 'Downloaded'\\\\\"\")",
+      "Bash(curl -v --connect-timeout 10 -o /dev/null \"https://services.gradle.org/distributions/gradle-8.14-all.zip\" 2>&1 | head -30)",
+      "Bash(curl -L --connect-timeout 30 --max-time 300 -o \"/c/Users/donvc/.gradle/wrapper/dists/gradle-8.14-all/c2qonpi39x1mddn7hk5gh9iqj/gradle-8.14-all.zip\" \"https://github.com/gradle/gradle-distributions/releases/download/v8.14.0/gradle-8.14-all.zip\" 2>&1)",
+      "Bash(TaskStop bkyqizvzx:*)",
+      "Bash(rm -f /c/Users/donvc/flutter/bin/cache/flutter.bat.lock && cmd //c \"cd /d C:\\\\\\\\Users\\\\\\\\donvc\\\\\\\\OneDrive\\\\\\\\Documents\\\\\\\\AiCP\\\\\\\\workspace_app\\\\\\\\tasker\\\\\\\\mobile_flutter\\\\\\\\android && gradlew.bat assembleDebug\")"
+    ]
+  }
+}
