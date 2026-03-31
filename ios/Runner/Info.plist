@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Tasker App</string>
+	<string>Tasker</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -45,5 +45,15 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Tasker needs camera access to upload photos for your service requests and profile.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Tasker needs photo library access to upload images for your service requests.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Tasker uses your location to find nearby service providers and show relevant listings.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Tasker uses your location to find nearby service providers and show relevant listings.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>Tasker uses Face ID to securely unlock the app instead of your PIN.</string>
 </dict>
 </plist>
